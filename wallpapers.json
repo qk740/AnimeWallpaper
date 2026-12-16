@@ -4,8 +4,8 @@
     "url": "https://w.wallhaven.cc/full/qr/wallhaven-qr5p7r.jpg",
     "resolution": "5715x3215",
     "ratio": "1.78",
-    "views": 8731,
-    "favorites": 151,
+    "views": 8991,
+    "favorites": 154,
     "colors": [
       "#996633",
       "#663300",
@@ -21,8 +21,8 @@
     "url": "https://w.wallhaven.cc/full/d8/wallhaven-d82oj3.jpg",
     "resolution": "2048x1280",
     "ratio": "1.6",
-    "views": 7781,
-    "favorites": 148,
+    "views": 8044,
+    "favorites": 152,
     "colors": [
       "#000000",
       "#663300",
@@ -38,8 +38,8 @@
     "url": "https://w.wallhaven.cc/full/rq/wallhaven-rqwp9q.jpg",
     "resolution": "2048x1152",
     "ratio": "1.78",
-    "views": 7104,
-    "favorites": 150,
+    "views": 7308,
+    "favorites": 155,
     "colors": [
       "#424153",
       "#000000",
@@ -55,8 +55,8 @@
     "url": "https://w.wallhaven.cc/full/zp/wallhaven-zp26zo.jpg",
     "resolution": "3840x2160",
     "ratio": "1.78",
-    "views": 6698,
-    "favorites": 92,
+    "views": 6907,
+    "favorites": 93,
     "colors": [
       "#424153",
       "#999999",
@@ -72,8 +72,8 @@
     "url": "https://w.wallhaven.cc/full/je/wallhaven-jerok5.png",
     "resolution": "3840x2160",
     "ratio": "1.78",
-    "views": 6644,
-    "favorites": 166,
+    "views": 6873,
+    "favorites": 168,
     "colors": [
       "#424153",
       "#000000",
@@ -89,8 +89,8 @@
     "url": "https://w.wallhaven.cc/full/7j/wallhaven-7jmrd3.png",
     "resolution": "3840x2160",
     "ratio": "1.78",
-    "views": 5793,
-    "favorites": 58,
+    "views": 5914,
+    "favorites": 59,
     "colors": [
       "#000000",
       "#424153",
@@ -106,8 +106,8 @@
     "url": "https://w.wallhaven.cc/full/9o/wallhaven-9oe9vd.jpg",
     "resolution": "2048x1152",
     "ratio": "1.78",
-    "views": 4991,
-    "favorites": 83,
+    "views": 5130,
+    "favorites": 86,
     "colors": [
       "#000000",
       "#663300",
@@ -123,8 +123,8 @@
     "url": "https://w.wallhaven.cc/full/je/wallhaven-jerzxp.jpg",
     "resolution": "2560x1440",
     "ratio": "1.78",
-    "views": 4730,
-    "favorites": 123,
+    "views": 4992,
+    "favorites": 129,
     "colors": [
       "#333399",
       "#0066cc",
@@ -140,8 +140,8 @@
     "url": "https://w.wallhaven.cc/full/1q/wallhaven-1qllv3.png",
     "resolution": "3840x2160",
     "ratio": "1.78",
-    "views": 4589,
-    "favorites": 107,
+    "views": 4716,
+    "favorites": 111,
     "colors": [
       "#abbcda",
       "#999999",
@@ -157,7 +157,7 @@
     "url": "https://w.wallhaven.cc/full/7j/wallhaven-7jmx19.png",
     "resolution": "3840x2160",
     "ratio": "1.78",
-    "views": 4553,
+    "views": 4680,
     "favorites": 71,
     "colors": [
       "#999999",
@@ -174,8 +174,8 @@
     "url": "https://w.wallhaven.cc/full/gw/wallhaven-gwvd33.jpg",
     "resolution": "5760x3240",
     "ratio": "1.78",
-    "views": 4363,
-    "favorites": 84,
+    "views": 4471,
+    "favorites": 85,
     "colors": [
       "#424153",
       "#999999",
@@ -191,8 +191,8 @@
     "url": "https://w.wallhaven.cc/full/21/wallhaven-21jwr9.jpg",
     "resolution": "3840x2160",
     "ratio": "1.78",
-    "views": 3722,
-    "favorites": 68,
+    "views": 3825,
+    "favorites": 72,
     "colors": [
       "#424153",
       "#000000",
@@ -204,11 +204,28 @@
     "source": "monthly_top"
   },
   {
+    "id": "7jmk7o",
+    "url": "https://w.wallhaven.cc/full/7j/wallhaven-7jmk7o.jpg",
+    "resolution": "4096x2304",
+    "ratio": "1.78",
+    "views": 3532,
+    "favorites": 96,
+    "colors": [
+      "#333399",
+      "#ffffff",
+      "#abbcda",
+      "#424153",
+      "#663399"
+    ],
+    "tags": [],
+    "source": "monthly_top"
+  },
+  {
     "id": "rqw1yw",
     "url": "https://w.wallhaven.cc/full/rq/wallhaven-rqw1yw.jpg",
     "resolution": "3840x2160",
     "ratio": "1.78",
-    "views": 3415,
+    "views": 3515,
     "favorites": 59,
     "colors": [
       "#e7d8b1",
@@ -221,29 +238,12 @@
     "source": "monthly_top"
   },
   {
-    "id": "7jmk7o",
-    "url": "https://w.wallhaven.cc/full/7j/wallhaven-7jmk7o.jpg",
-    "resolution": "4096x2304",
-    "ratio": "1.78",
-    "views": 3417,
-    "favorites": 94,
-    "colors": [
-      "#333399",
-      "#ffffff",
-      "#abbcda",
-      "#424153",
-      "#663399"
-    ],
-    "tags": [],
-    "source": "monthly_top"
-  },
-  {
     "id": "mlrgek",
     "url": "https://w.wallhaven.cc/full/ml/wallhaven-mlrgek.png",
     "resolution": "2240x1260",
     "ratio": "1.78",
-    "views": 3191,
-    "favorites": 62,
+    "views": 3265,
+    "favorites": 63,
     "colors": [
       "#ffffff",
       "#424153",
@@ -259,8 +259,8 @@
     "url": "https://w.wallhaven.cc/full/og/wallhaven-ogwjg5.png",
     "resolution": "4096x2304",
     "ratio": "1.78",
-    "views": 3056,
-    "favorites": 46,
+    "views": 3119,
+    "favorites": 47,
     "colors": [
       "#424153",
       "#999999",
@@ -276,8 +276,8 @@
     "url": "https://w.wallhaven.cc/full/7j/wallhaven-7jmxj9.png",
     "resolution": "1920x1080",
     "ratio": "1.78",
-    "views": 2897,
-    "favorites": 12,
+    "views": 2980,
+    "favorites": 13,
     "colors": [
       "#000000",
       "#424153",
@@ -293,7 +293,7 @@
     "url": "https://w.wallhaven.cc/full/qr/wallhaven-qr5mdl.png",
     "resolution": "2880x1620",
     "ratio": "1.78",
-    "views": 2876,
+    "views": 2962,
     "favorites": 52,
     "colors": [
       "#424153",
@@ -310,8 +310,8 @@
     "url": "https://w.wallhaven.cc/full/8g/wallhaven-8gpwmy.jpg",
     "resolution": "3840x2160",
     "ratio": "1.78",
-    "views": 2757,
-    "favorites": 66,
+    "views": 2848,
+    "favorites": 67,
     "colors": [
       "#cccccc",
       "#999999",
@@ -323,11 +323,28 @@
     "source": "monthly_top"
   },
   {
+    "id": "8gpym1",
+    "url": "https://w.wallhaven.cc/full/8g/wallhaven-8gpym1.png",
+    "resolution": "3840x2160",
+    "ratio": "1.78",
+    "views": 2805,
+    "favorites": 57,
+    "colors": [
+      "#999999",
+      "#cccccc",
+      "#424153",
+      "#ffffff",
+      "#660000"
+    ],
+    "tags": [],
+    "source": "monthly_top"
+  },
+  {
     "id": "vp3dym",
     "url": "https://w.wallhaven.cc/full/vp/wallhaven-vp3dym.png",
     "resolution": "4096x2304",
     "ratio": "1.78",
-    "views": 2696,
+    "views": 2748,
     "favorites": 41,
     "colors": [
       "#cccccc",
@@ -340,29 +357,12 @@
     "source": "monthly_top"
   },
   {
-    "id": "8gpym1",
-    "url": "https://w.wallhaven.cc/full/8g/wallhaven-8gpym1.png",
-    "resolution": "3840x2160",
-    "ratio": "1.78",
-    "views": 2665,
-    "favorites": 54,
-    "colors": [
-      "#999999",
-      "#cccccc",
-      "#424153",
-      "#ffffff",
-      "#660000"
-    ],
-    "tags": [],
-    "source": "monthly_top"
-  },
-  {
     "id": "7jmk3y",
     "url": "https://w.wallhaven.cc/full/7j/wallhaven-7jmk3y.png",
     "resolution": "3840x2160",
     "ratio": "1.78",
-    "views": 2621,
-    "favorites": 23,
+    "views": 2726,
+    "favorites": 24,
     "colors": [
       "#424153",
       "#ffffff",
@@ -378,8 +378,8 @@
     "url": "https://w.wallhaven.cc/full/xe/wallhaven-xew9lz.jpg",
     "resolution": "1920x1080",
     "ratio": "1.78",
-    "views": 2586,
-    "favorites": 28,
+    "views": 2663,
+    "favorites": 29,
     "colors": [
       "#000000",
       "#333399",
@@ -395,7 +395,7 @@
     "url": "https://w.wallhaven.cc/full/6l/wallhaven-6l7yll.png",
     "resolution": "4096x2304",
     "ratio": "1.78",
-    "views": 2534,
+    "views": 2569,
     "favorites": 46,
     "colors": [
       "#424153",
@@ -408,1087 +408,220 @@
     "source": "monthly_top"
   },
   {
-    "id": "rqep3w",
-    "url": "https://w.wallhaven.cc/full/rq/wallhaven-rqep3w.png",
-    "resolution": "1920x1080",
+    "id": "4371ky",
+    "url": "https://w.wallhaven.cc/full/43/wallhaven-4371ky.jpg",
+    "resolution": "2500x1406",
     "ratio": "1.78",
-    "views": 770,
-    "favorites": 9,
-    "colors": [
-      "#999999",
-      "#424153",
-      "#cccccc",
-      "#ffffff",
-      "#abbcda"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "6k97m6",
-    "url": "https://w.wallhaven.cc/full/6k/wallhaven-6k97m6.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 5801,
-    "favorites": 47,
-    "colors": [
-      "#000000",
-      "#663300",
-      "#cc3333",
-      "#cc6633",
-      "#ffcc33"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "21e81x",
-    "url": "https://w.wallhaven.cc/full/21/wallhaven-21e81x.png",
-    "resolution": "3838x2159",
-    "ratio": "1.78",
-    "views": 1028,
-    "favorites": 1,
-    "colors": [
-      "#000000",
-      "#999999",
-      "#996633",
-      "#424153",
-      "#e7d8b1"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "dg51v3",
-    "url": "https://w.wallhaven.cc/full/dg/wallhaven-dg51v3.png",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 3822,
-    "favorites": 35,
-    "colors": [
-      "#000000",
-      "#424153",
-      "#999999",
-      "#cccccc",
-      "#996633"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "95ke81",
-    "url": "https://w.wallhaven.cc/full/95/wallhaven-95ke81.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 4334,
-    "favorites": 15,
-    "colors": [
-      "#cccccc",
-      "#000000",
-      "#424153",
-      "#999999",
-      "#e7d8b1"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "6q72jw",
-    "url": "https://w.wallhaven.cc/full/6q/wallhaven-6q72jw.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 2175,
-    "favorites": 6,
-    "colors": [
-      "#424153",
-      "#ffffff",
-      "#0099cc",
-      "#999999",
-      "#cccccc"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "3923dd",
-    "url": "https://w.wallhaven.cc/full/39/wallhaven-3923dd.png",
-    "resolution": "3840x2160",
-    "ratio": "1.78",
-    "views": 1722,
-    "favorites": 6,
-    "colors": [
-      "#424153",
-      "#333399",
-      "#999999",
-      "#663399",
-      "#cccccc"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "39q6y9",
-    "url": "https://w.wallhaven.cc/full/39/wallhaven-39q6y9.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 4195,
-    "favorites": 16,
-    "colors": [
-      "#000000",
-      "#e7d8b1",
-      "#424153",
-      "#ffffff",
-      "#999999"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "d8welo",
-    "url": "https://w.wallhaven.cc/full/d8/wallhaven-d8welo.png",
-    "resolution": "2560x1440",
-    "ratio": "1.78",
-    "views": 4768,
-    "favorites": 99,
-    "colors": [
-      "#66cccc",
-      "#000000",
-      "#424153",
-      "#ffffff",
-      "#fdadc7"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "v926p3",
-    "url": "https://w.wallhaven.cc/full/v9/wallhaven-v926p3.jpg",
-    "resolution": "5336x3000",
-    "ratio": "1.78",
-    "views": 4450,
-    "favorites": 33,
-    "colors": [
-      "#fdadc7",
-      "#999999",
-      "#ea4c88",
-      "#cccccc",
-      "#ffffff"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "5ddle9",
-    "url": "https://w.wallhaven.cc/full/5d/wallhaven-5ddle9.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 2748,
-    "favorites": 10,
-    "colors": [
-      "#ffffff",
-      "#333399",
-      "#424153",
-      "#0066cc",
-      "#abbcda"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "4omwg7",
-    "url": "https://w.wallhaven.cc/full/4o/wallhaven-4omwg7.jpg",
-    "resolution": "1920x1200",
-    "ratio": "1.6",
-    "views": 3565,
-    "favorites": 12,
-    "colors": [
-      "#ffffff",
-      "#cccccc",
-      "#999999",
-      "#000000",
-      "#424153"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "yjm8lk",
-    "url": "https://w.wallhaven.cc/full/yj/wallhaven-yjm8lk.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 2039,
-    "favorites": 8,
-    "colors": [
-      "#cccccc",
-      "#ffffff",
-      "#999999",
-      "#424153",
-      "#abbcda"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "d575go",
-    "url": "https://w.wallhaven.cc/full/d5/wallhaven-d575go.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 2225,
-    "favorites": 6,
-    "colors": [
-      "#424153",
-      "#663399",
-      "#000000",
-      "#e7d8b1",
-      "#999999"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "3kewgy",
-    "url": "https://w.wallhaven.cc/full/3k/wallhaven-3kewgy.png",
-    "resolution": "3072x1728",
-    "ratio": "1.78",
-    "views": 2819,
-    "favorites": 21,
-    "colors": [
-      "#cccccc",
-      "#999999",
-      "#e7d8b1",
-      "#abbcda",
-      "#ffffff"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "lql7kr",
-    "url": "https://w.wallhaven.cc/full/lq/wallhaven-lql7kr.png",
-    "resolution": "1920x1200",
-    "ratio": "1.6",
-    "views": 2160,
-    "favorites": 6,
-    "colors": [
-      "#ffffff",
-      "#fdadc7",
-      "#999999",
-      "#ea4c88",
-      "#e7d8b1"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "4gl7v7",
-    "url": "https://w.wallhaven.cc/full/4g/wallhaven-4gl7v7.jpg",
-    "resolution": "2560x1600",
-    "ratio": "1.6",
-    "views": 3160,
-    "favorites": 22,
-    "colors": [
-      "#ffcc33",
-      "#e7d8b1",
-      "#663300",
-      "#660000",
-      "#cccc33"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "d5oe5j",
-    "url": "https://w.wallhaven.cc/full/d5/wallhaven-d5oe5j.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 3627,
-    "favorites": 22,
-    "colors": [
-      "#424153",
-      "#999999",
-      "#cccccc",
-      "#996633",
-      "#e7d8b1"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "m3j731",
-    "url": "https://w.wallhaven.cc/full/m3/wallhaven-m3j731.png",
-    "resolution": "3840x2160",
-    "ratio": "1.78",
-    "views": 6781,
-    "favorites": 52,
-    "colors": [
-      "#000000",
-      "#ffffff",
-      "#424153",
-      "#cccccc",
-      "#999999"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "016km9",
-    "url": "https://w.wallhaven.cc/full/01/wallhaven-016km9.jpg",
-    "resolution": "1920x1200",
-    "ratio": "1.6",
-    "views": 2614,
-    "favorites": 12,
-    "colors": [
-      "#ffffff",
-      "#000000",
-      "#999999",
-      "#996633",
-      "#e7d8b1"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "xeedro",
-    "url": "https://w.wallhaven.cc/full/xe/wallhaven-xeedro.png",
-    "resolution": "3840x2160",
-    "ratio": "1.78",
-    "views": 3496,
-    "favorites": 10,
-    "colors": [
-      "#000000",
-      "#424153",
-      "#663300",
-      "#996633",
-      "#660000"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "j3owrp",
-    "url": "https://w.wallhaven.cc/full/j3/wallhaven-j3owrp.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 1515,
-    "favorites": 5,
-    "colors": [
-      "#424153",
-      "#ffffff",
-      "#000000",
-      "#e7d8b1",
-      "#fdadc7"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "wq2erp",
-    "url": "https://w.wallhaven.cc/full/wq/wallhaven-wq2erp.jpg",
-    "resolution": "5120x2880",
-    "ratio": "1.78",
-    "views": 4409,
-    "favorites": 25,
-    "colors": [
-      "#000000",
-      "#424153",
-      "#999999",
-      "#cccccc",
-      "#999900"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "6qj2ox",
-    "url": "https://w.wallhaven.cc/full/6q/wallhaven-6qj2ox.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 7685,
-    "favorites": 34,
-    "colors": [
-      "#ffffff",
-      "#424153",
-      "#999999",
-      "#cccccc",
-      "#000000"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "7jx713",
-    "url": "https://w.wallhaven.cc/full/7j/wallhaven-7jx713.png",
-    "resolution": "3840x2160",
-    "ratio": "1.78",
-    "views": 3563,
-    "favorites": 42,
-    "colors": [
-      "#424153",
-      "#cccccc",
-      "#abbcda",
-      "#66cccc",
-      "#999999"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "43g9jd",
-    "url": "https://w.wallhaven.cc/full/43/wallhaven-43g9jd.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 4243,
-    "favorites": 6,
-    "colors": [
-      "#ffffff",
-      "#cccccc",
-      "#424153",
-      "#999999",
-      "#000000"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "761ome",
-    "url": "https://w.wallhaven.cc/full/76/wallhaven-761ome.png",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 4079,
-    "favorites": 27,
-    "colors": [
-      "#424153",
-      "#000000",
-      "#cccccc",
-      "#999999",
-      "#ffffff"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "nkgw71",
-    "url": "https://w.wallhaven.cc/full/nk/wallhaven-nkgw71.png",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 4420,
-    "favorites": 13,
-    "colors": [
-      "#424153",
-      "#000000",
-      "#660000",
-      "#663300",
-      "#996633"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "eo567k",
-    "url": "https://w.wallhaven.cc/full/eo/wallhaven-eo567k.png",
-    "resolution": "2560x1440",
-    "ratio": "1.78",
-    "views": 12852,
-    "favorites": 44,
-    "colors": [
-      "#000000",
-      "#424153",
-      "#e7d8b1",
-      "#999999",
-      "#660000"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "4vk663",
-    "url": "https://w.wallhaven.cc/full/4v/wallhaven-4vk663.png",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 7431,
-    "favorites": 45,
-    "colors": [
-      "#424153",
-      "#000000",
-      "#663399",
-      "#660000",
-      "#993399"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "479pje",
-    "url": "https://w.wallhaven.cc/full/47/wallhaven-479pje.jpg",
-    "resolution": "2093x1307",
-    "ratio": "1.6",
-    "views": 6869,
-    "favorites": 17,
-    "colors": [
-      "#000000",
-      "#424153",
-      "#ffffff",
-      "#abbcda",
-      "#0066cc"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "0qvxzl",
-    "url": "https://w.wallhaven.cc/full/0q/wallhaven-0qvxzl.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 7681,
-    "favorites": 39,
-    "colors": [
-      "#000000",
-      "#660000",
-      "#cc3333",
-      "#990000",
-      "#cc0000"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "eyz9ll",
-    "url": "https://w.wallhaven.cc/full/ey/wallhaven-eyz9ll.jpg",
-    "resolution": "2046x1151",
-    "ratio": "1.78",
-    "views": 6445,
-    "favorites": 62,
-    "colors": [
-      "#cccccc",
-      "#999999",
-      "#abbcda",
-      "#ffffff",
-      "#993399"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "4v3omm",
-    "url": "https://w.wallhaven.cc/full/4v/wallhaven-4v3omm.png",
-    "resolution": "1920x1200",
-    "ratio": "1.6",
-    "views": 3347,
-    "favorites": 6,
-    "colors": [
-      "#ffffff",
-      "#999999",
-      "#cccccc",
-      "#424153",
-      "#fdadc7"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "xe5kev",
-    "url": "https://w.wallhaven.cc/full/xe/wallhaven-xe5kev.png",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 6302,
-    "favorites": 34,
-    "colors": [
-      "#999999",
-      "#ffffff",
-      "#996633",
-      "#424153",
-      "#cccccc"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "vmg1q5",
-    "url": "https://w.wallhaven.cc/full/vm/wallhaven-vmg1q5.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 2004,
-    "favorites": 3,
-    "colors": [
-      "#abbcda",
-      "#663399",
-      "#999999",
-      "#66cccc",
-      "#ffffff"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "k8kjl6",
-    "url": "https://w.wallhaven.cc/full/k8/wallhaven-k8kjl6.png",
-    "resolution": "2560x1440",
-    "ratio": "1.78",
-    "views": 2332,
-    "favorites": 17,
-    "colors": [
-      "#ffffff",
-      "#999999",
-      "#e7d8b1",
-      "#cccccc",
-      "#fdadc7"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "9mgzm1",
-    "url": "https://w.wallhaven.cc/full/9m/wallhaven-9mgzm1.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 3343,
-    "favorites": 42,
-    "colors": [
-      "#333399",
-      "#ffffff",
-      "#abbcda",
-      "#999999",
-      "#66cccc"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "rd6y8w",
-    "url": "https://w.wallhaven.cc/full/rd/wallhaven-rd6y8w.jpg",
-    "resolution": "2667x1500",
-    "ratio": "1.78",
-    "views": 3620,
-    "favorites": 49,
-    "colors": [
-      "#ffffff",
-      "#cccccc",
-      "#999999",
-      "#abbcda",
-      "#e7d8b1"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "z8x25y",
-    "url": "https://w.wallhaven.cc/full/z8/wallhaven-z8x25y.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 3849,
-    "favorites": 62,
-    "colors": [
-      "#ffffff",
-      "#424153",
-      "#e7d8b1",
-      "#cccccc",
-      "#999999"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "zx899v",
-    "url": "https://w.wallhaven.cc/full/zx/wallhaven-zx899v.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 2386,
-    "favorites": 12,
-    "colors": [
-      "#ffffff",
-      "#abbcda",
-      "#cccccc",
-      "#66cccc",
-      "#0099cc"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "4ymlyx",
-    "url": "https://w.wallhaven.cc/full/4y/wallhaven-4ymlyx.jpg",
-    "resolution": "2560x1440",
-    "ratio": "1.78",
-    "views": 5952,
-    "favorites": 20,
-    "colors": [
-      "#000000",
-      "#996633",
-      "#663300",
-      "#424153",
-      "#e7d8b1"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "4drg2l",
-    "url": "https://w.wallhaven.cc/full/4d/wallhaven-4drg2l.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 7114,
-    "favorites": 47,
-    "colors": [
-      "#424153",
-      "#996633",
-      "#999999",
-      "#666600",
-      "#e7d8b1"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "0p6wdp",
-    "url": "https://w.wallhaven.cc/full/0p/wallhaven-0p6wdp.png",
-    "resolution": "1920x1200",
-    "ratio": "1.6",
-    "views": 3687,
-    "favorites": 16,
-    "colors": [
-      "#cccccc",
-      "#999999",
-      "#424153",
-      "#ffffff",
-      "#996633"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "ym3kzd",
-    "url": "https://w.wallhaven.cc/full/ym/wallhaven-ym3kzd.png",
-    "resolution": "2000x1125",
-    "ratio": "1.78",
-    "views": 11455,
-    "favorites": 104,
-    "colors": [
-      "#424153",
-      "#000000",
-      "#999999",
-      "#663399",
-      "#996633"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "459wl8",
-    "url": "https://w.wallhaven.cc/full/45/wallhaven-459wl8.jpg",
-    "resolution": "1920x1200",
-    "ratio": "1.6",
-    "views": 2798,
-    "favorites": 17,
-    "colors": [
-      "#000000",
-      "#333399",
-      "#0099cc",
-      "#ffffff",
-      "#0066cc"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "0peko9",
-    "url": "https://w.wallhaven.cc/full/0p/wallhaven-0peko9.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 5763,
+    "views": 3573,
     "favorites": 19,
     "colors": [
       "#424153",
-      "#999999",
-      "#333399",
       "#000000",
+      "#999999",
+      "#996633",
       "#cccccc"
     ],
     "tags": [],
     "source": "random_fill"
   },
   {
-    "id": "zmzy9w",
-    "url": "https://w.wallhaven.cc/full/zm/wallhaven-zmzy9w.png",
-    "resolution": "3840x2160",
+    "id": "4v1ldp",
+    "url": "https://w.wallhaven.cc/full/4v/wallhaven-4v1ldp.jpg",
+    "resolution": "2320x1305",
     "ratio": "1.78",
-    "views": 2769,
-    "favorites": 11,
+    "views": 4049,
+    "favorites": 16,
     "colors": [
-      "#424153",
-      "#333399",
-      "#663399",
       "#999999",
+      "#e7d8b1",
+      "#000000",
+      "#424153",
       "#996633"
     ],
     "tags": [],
     "source": "random_fill"
   },
   {
-    "id": "qr5g95",
-    "url": "https://w.wallhaven.cc/full/qr/wallhaven-qr5g95.png",
-    "resolution": "4096x2304",
-    "ratio": "1.78",
-    "views": 1798,
-    "favorites": 34,
+    "id": "49j81x",
+    "url": "https://w.wallhaven.cc/full/49/wallhaven-49j81x.jpg",
+    "resolution": "1920x1200",
+    "ratio": "1.6",
+    "views": 7965,
+    "favorites": 36,
     "colors": [
       "#424153",
+      "#cccccc",
       "#999999",
-      "#abbcda",
-      "#000000",
-      "#ffffff"
+      "#ffffff",
+      "#000000"
     ],
     "tags": [],
     "source": "random_fill"
   },
   {
-    "id": "n6w2g6",
-    "url": "https://w.wallhaven.cc/full/n6/wallhaven-n6w2g6.png",
+    "id": "o3gpd7",
+    "url": "https://w.wallhaven.cc/full/o3/wallhaven-o3gpd7.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 5831,
+    "favorites": 64,
+    "colors": [
+      "#424153",
+      "#ffffff",
+      "#cccccc",
+      "#abbcda",
+      "#999999"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "x61o7o",
+    "url": "https://w.wallhaven.cc/full/x6/wallhaven-x61o7o.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 3351,
+    "favorites": 14,
+    "colors": [
+      "#000000",
+      "#663300",
+      "#424153",
+      "#996633",
+      "#666600"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "vmpj53",
+    "url": "https://w.wallhaven.cc/full/vm/wallhaven-vmpj53.jpg",
+    "resolution": "2560x1600",
+    "ratio": "1.6",
+    "views": 3178,
+    "favorites": 30,
+    "colors": [
+      "#999999",
+      "#996633",
+      "#424153",
+      "#e7d8b1",
+      "#663300"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "zmpo7g",
+    "url": "https://w.wallhaven.cc/full/zm/wallhaven-zmpo7g.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 2311,
+    "favorites": 7,
+    "colors": [
+      "#000000",
+      "#996633",
+      "#cc6633",
+      "#424153",
+      "#663300"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "p89wde",
+    "url": "https://w.wallhaven.cc/full/p8/wallhaven-p89wde.jpg",
+    "resolution": "3592x2020",
+    "ratio": "1.78",
+    "views": 1867,
+    "favorites": 15,
+    "colors": [
+      "#999999",
+      "#e7d8b1",
+      "#996633",
+      "#424153",
+      "#cc6633"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "dgrvpg",
+    "url": "https://w.wallhaven.cc/full/dg/wallhaven-dgrvpg.png",
+    "resolution": "3840x2160",
+    "ratio": "1.78",
+    "views": 4645,
+    "favorites": 23,
+    "colors": [
+      "#424153",
+      "#996633",
+      "#999999",
+      "#e7d8b1",
+      "#663300"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "xlrkjv",
+    "url": "https://w.wallhaven.cc/full/xl/wallhaven-xlrkjv.png",
+    "resolution": "3840x2160",
+    "ratio": "1.78",
+    "views": 2529,
+    "favorites": 15,
+    "colors": [
+      "#999999",
+      "#424153",
+      "#663399",
+      "#fdadc7",
+      "#ea4c88"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "j8vdgp",
+    "url": "https://w.wallhaven.cc/full/j8/wallhaven-j8vdgp.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 2956,
+    "favorites": 10,
+    "colors": [
+      "#333399",
+      "#999999",
+      "#e7d8b1",
+      "#424153",
+      "#fdadc7"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "6q2mlw",
+    "url": "https://w.wallhaven.cc/full/6q/wallhaven-6q2mlw.jpg",
     "resolution": "1920x1200",
     "ratio": "1.6",
-    "views": 6188,
-    "favorites": 17,
+    "views": 3180,
+    "favorites": 8,
     "colors": [
-      "#ffffff",
-      "#000000",
       "#424153",
+      "#ffffff",
       "#999999",
+      "#e7d8b1",
       "#cccccc"
     ],
     "tags": [],
     "source": "random_fill"
   },
   {
-    "id": "w8r5qq",
-    "url": "https://w.wallhaven.cc/full/w8/wallhaven-w8r5qq.jpg",
-    "resolution": "1920x1080",
+    "id": "mlr7jm",
+    "url": "https://w.wallhaven.cc/full/ml/wallhaven-mlr7jm.jpg",
+    "resolution": "3072x1728",
     "ratio": "1.78",
-    "views": 3731,
-    "favorites": 11,
-    "colors": [
-      "#e7d8b1",
-      "#ffffff",
-      "#996633",
-      "#cc6633",
-      "#cccc33"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "4g92p7",
-    "url": "https://w.wallhaven.cc/full/4g/wallhaven-4g92p7.jpg",
-    "resolution": "3840x2160",
-    "ratio": "1.78",
-    "views": 9398,
-    "favorites": 17,
+    "views": 526,
+    "favorites": 15,
     "colors": [
       "#000000",
-      "#663300",
-      "#996633",
-      "#cc6633",
-      "#660000"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "5dl669",
-    "url": "https://w.wallhaven.cc/full/5d/wallhaven-5dl669.png",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 3931,
-    "favorites": 23,
-    "colors": [
-      "#fdadc7",
-      "#999999",
-      "#ea4c88",
-      "#996633",
-      "#660000"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "vq3dq8",
-    "url": "https://w.wallhaven.cc/full/vq/wallhaven-vq3dq8.jpg",
-    "resolution": "3968x2232",
-    "ratio": "1.78",
-    "views": 4676,
-    "favorites": 17,
-    "colors": [
-      "#cccccc",
-      "#ffffff",
-      "#e7d8b1",
-      "#fdadc7",
-      "#abbcda"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "gjgme7",
-    "url": "https://w.wallhaven.cc/full/gj/wallhaven-gjgme7.jpg",
-    "resolution": "2560x1440",
-    "ratio": "1.78",
-    "views": 8904,
-    "favorites": 93,
-    "colors": [
-      "#ffffff",
-      "#333399",
-      "#999999",
-      "#abbcda",
-      "#424153"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "y8yqyg",
-    "url": "https://w.wallhaven.cc/full/y8/wallhaven-y8yqyg.jpg",
-    "resolution": "2667x1500",
-    "ratio": "1.78",
-    "views": 2473,
-    "favorites": 16,
-    "colors": [
-      "#ffffff",
       "#424153",
-      "#000000",
       "#660000",
-      "#990000"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "w5mpjr",
-    "url": "https://w.wallhaven.cc/full/w5/wallhaven-w5mpjr.jpg",
-    "resolution": "3200x1800",
-    "ratio": "1.78",
-    "views": 1312,
-    "favorites": 14,
-    "colors": [
-      "#424153",
-      "#000000",
-      "#996633",
-      "#cccc33",
-      "#999999"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "3kzmk9",
-    "url": "https://w.wallhaven.cc/full/3k/wallhaven-3kzmk9.png",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 2630,
-    "favorites": 16,
-    "colors": [
-      "#cccccc",
-      "#999999",
-      "#000000",
-      "#424153",
-      "#ffffff"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "k9w98q",
-    "url": "https://w.wallhaven.cc/full/k9/wallhaven-k9w98q.jpg",
-    "resolution": "1920x1200",
-    "ratio": "1.6",
-    "views": 3090,
-    "favorites": 13,
-    "colors": [
-      "#000000",
-      "#424153",
-      "#999999",
-      "#cccccc",
-      "#663399"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "d4vl30",
-    "url": "https://w.wallhaven.cc/full/d4/wallhaven-d4vl30.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 6995,
-    "favorites": 34,
-    "colors": [
-      "#424153",
-      "#e7d8b1",
-      "#ea4c88",
-      "#cccccc",
-      "#ffffff"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "0wjmkr",
-    "url": "https://w.wallhaven.cc/full/0w/wallhaven-0wjmkr.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 4799,
-    "favorites": 22,
-    "colors": [
-      "#000000",
-      "#424153",
-      "#333399",
-      "#663399",
-      "#993399"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "y81qzg",
-    "url": "https://w.wallhaven.cc/full/y8/wallhaven-y81qzg.png",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 954,
-    "favorites": 2,
-    "colors": [
-      "#ffffff",
-      "#000000",
-      "#66cccc",
-      "#cccccc",
-      "#999999"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "m9lvl8",
-    "url": "https://w.wallhaven.cc/full/m9/wallhaven-m9lvl8.png",
-    "resolution": "3840x2160",
-    "ratio": "1.78",
-    "views": 3369,
-    "favorites": 33,
-    "colors": [
-      "#000000",
-      "#424153",
-      "#999999",
-      "#cccccc",
-      "#abbcda"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "og7g6m",
-    "url": "https://w.wallhaven.cc/full/og/wallhaven-og7g6m.jpg",
-    "resolution": "4000x2500",
-    "ratio": "1.6",
-    "views": 7029,
-    "favorites": 121,
-    "colors": [
-      "#e7d8b1",
-      "#ffffff",
-      "#ffcc33",
       "#999999",
       "#663300"
     ],
@@ -1496,29 +629,318 @@
     "source": "random_fill"
   },
   {
-    "id": "e7py7k",
-    "url": "https://w.wallhaven.cc/full/e7/wallhaven-e7py7k.jpg",
-    "resolution": "4096x2304",
+    "id": "d59j9j",
+    "url": "https://w.wallhaven.cc/full/d5/wallhaven-d59j9j.png",
+    "resolution": "1920x1080",
     "ratio": "1.78",
-    "views": 16302,
-    "favorites": 253,
+    "views": 1911,
+    "favorites": 7,
     "colors": [
+      "#424153",
       "#999999",
-      "#abbcda",
-      "#ffffff",
-      "#66cccc",
-      "#663399"
+      "#663399",
+      "#996633",
+      "#cc6633"
     ],
     "tags": [],
     "source": "random_fill"
   },
   {
-    "id": "3lex7d",
-    "url": "https://w.wallhaven.cc/full/3l/wallhaven-3lex7d.png",
-    "resolution": "2560x1440",
+    "id": "yqgge7",
+    "url": "https://w.wallhaven.cc/full/yq/wallhaven-yqgge7.png",
+    "resolution": "3838x2158",
     "ratio": "1.78",
-    "views": 2003,
+    "views": 8004,
+    "favorites": 122,
+    "colors": [
+      "#424153",
+      "#999999",
+      "#000000",
+      "#66cccc",
+      "#abbcda"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "83krm2",
+    "url": "https://w.wallhaven.cc/full/83/wallhaven-83krm2.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 4286,
+    "favorites": 29,
+    "colors": [
+      "#000000",
+      "#424153",
+      "#e7d8b1",
+      "#996633",
+      "#ffffff"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "pko6x9",
+    "url": "https://w.wallhaven.cc/full/pk/wallhaven-pko6x9.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 3305,
+    "favorites": 11,
+    "colors": [
+      "#424153",
+      "#996633",
+      "#999999",
+      "#e7d8b1",
+      "#000000"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "mp9qyk",
+    "url": "https://w.wallhaven.cc/full/mp/wallhaven-mp9qyk.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 3906,
+    "favorites": 9,
+    "colors": [
+      "#ffffff",
+      "#cccccc",
+      "#999999",
+      "#e7d8b1",
+      "#424153"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "2kkxqm",
+    "url": "https://w.wallhaven.cc/full/2k/wallhaven-2kkxqm.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 2979,
+    "favorites": 20,
+    "colors": [
+      "#cccccc",
+      "#ffffff",
+      "#999999",
+      "#996633",
+      "#424153"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "4lx3yl",
+    "url": "https://w.wallhaven.cc/full/4l/wallhaven-4lx3yl.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 7849,
+    "favorites": 58,
+    "colors": [
+      "#ffffff",
+      "#cccccc",
+      "#abbcda",
+      "#999999",
+      "#424153"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "726vpo",
+    "url": "https://w.wallhaven.cc/full/72/wallhaven-726vpo.jpg",
+    "resolution": "3840x2160",
+    "ratio": "1.78",
+    "views": 6658,
+    "favorites": 57,
+    "colors": [
+      "#424153",
+      "#000000",
+      "#333399",
+      "#999999",
+      "#abbcda"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "9o9xgd",
+    "url": "https://w.wallhaven.cc/full/9o/wallhaven-9o9xgd.png",
+    "resolution": "3840x2160",
+    "ratio": "1.78",
+    "views": 1342,
+    "favorites": 12,
+    "colors": [
+      "#424153",
+      "#999999",
+      "#000000",
+      "#abbcda",
+      "#996633"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "nzppwy",
+    "url": "https://w.wallhaven.cc/full/nz/wallhaven-nzppwy.jpg",
+    "resolution": "1920x1200",
+    "ratio": "1.6",
+    "views": 2840,
+    "favorites": 3,
+    "colors": [
+      "#0099cc",
+      "#66cccc",
+      "#424153",
+      "#000000",
+      "#0066cc"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "k8r81m",
+    "url": "https://w.wallhaven.cc/full/k8/wallhaven-k8r81m.png",
+    "resolution": "3840x2160",
+    "ratio": "1.78",
+    "views": 915,
+    "favorites": 7,
+    "colors": [
+      "#424153",
+      "#000000",
+      "#333399",
+      "#0066cc",
+      "#e7d8b1"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "0qwvwq",
+    "url": "https://w.wallhaven.cc/full/0q/wallhaven-0qwvwq.jpg",
+    "resolution": "1920x1200",
+    "ratio": "1.6",
+    "views": 2810,
+    "favorites": 8,
+    "colors": [
+      "#e7d8b1",
+      "#fdadc7",
+      "#ffffff",
+      "#999999",
+      "#996633"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "4gm133",
+    "url": "https://w.wallhaven.cc/full/4g/wallhaven-4gm133.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 4011,
     "favorites": 6,
+    "colors": [
+      "#000000",
+      "#424153",
+      "#999999",
+      "#663300",
+      "#996633"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "g8e753",
+    "url": "https://w.wallhaven.cc/full/g8/wallhaven-g8e753.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 7215,
+    "favorites": 83,
+    "colors": [
+      "#424153",
+      "#000000",
+      "#cc3333",
+      "#663399",
+      "#e7d8b1"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "v975wm",
+    "url": "https://w.wallhaven.cc/full/v9/wallhaven-v975wm.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 3651,
+    "favorites": 38,
+    "colors": [
+      "#000000",
+      "#e7d8b1",
+      "#ffffff",
+      "#424153",
+      "#cccccc"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "dppm83",
+    "url": "https://w.wallhaven.cc/full/dp/wallhaven-dppm83.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 38090,
+    "favorites": 144,
+    "colors": [
+      "#424153",
+      "#999999",
+      "#000000",
+      "#996633",
+      "#e7d8b1"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "k82ye6",
+    "url": "https://w.wallhaven.cc/full/k8/wallhaven-k82ye6.jpg",
+    "resolution": "2500x1404",
+    "ratio": "1.78",
+    "views": 1144,
+    "favorites": 27,
+    "colors": [
+      "#424153",
+      "#000000",
+      "#996633",
+      "#999999",
+      "#cccccc"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "4g8d53",
+    "url": "https://w.wallhaven.cc/full/4g/wallhaven-4g8d53.jpg",
+    "resolution": "1920x1200",
+    "ratio": "1.6",
+    "views": 6524,
+    "favorites": 12,
+    "colors": [
+      "#000000",
+      "#424153",
+      "#660000",
+      "#663300",
+      "#999999"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "lyw52r",
+    "url": "https://w.wallhaven.cc/full/ly/wallhaven-lyw52r.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 1053,
+    "favorites": 11,
     "colors": [
       "#000000",
       "#424153",
@@ -1530,16 +952,679 @@
     "source": "random_fill"
   },
   {
-    "id": "3k9ppd",
-    "url": "https://w.wallhaven.cc/full/3k/wallhaven-3k9ppd.jpg",
+    "id": "d8d66l",
+    "url": "https://w.wallhaven.cc/full/d8/wallhaven-d8d66l.png",
     "resolution": "1920x1080",
     "ratio": "1.78",
-    "views": 2606,
+    "views": 2250,
+    "favorites": 7,
+    "colors": [
+      "#cc3333",
+      "#cc6633",
+      "#ea4c88",
+      "#663300",
+      "#660000"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "qd9kr7",
+    "url": "https://w.wallhaven.cc/full/qd/wallhaven-qd9kr7.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 4742,
+    "favorites": 25,
+    "colors": [
+      "#ffffff",
+      "#000000",
+      "#424153",
+      "#999999",
+      "#cccccc"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "9dz1g8",
+    "url": "https://w.wallhaven.cc/full/9d/wallhaven-9dz1g8.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 2032,
+    "favorites": 26,
+    "colors": [
+      "#ffffff",
+      "#e7d8b1",
+      "#999999",
+      "#abbcda",
+      "#cccccc"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "k9pqyd",
+    "url": "https://w.wallhaven.cc/full/k9/wallhaven-k9pqyd.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 2190,
     "favorites": 11,
     "colors": [
+      "#424153",
+      "#000000",
+      "#333399",
+      "#999999",
+      "#663399"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "k9j9dd",
+    "url": "https://w.wallhaven.cc/full/k9/wallhaven-k9j9dd.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 5734,
+    "favorites": 30,
+    "colors": [
+      "#ffffff",
+      "#424153",
+      "#abbcda",
       "#66cccc",
+      "#999999"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "l3vqdl",
+    "url": "https://w.wallhaven.cc/full/l3/wallhaven-l3vqdl.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 4415,
+    "favorites": 11,
+    "colors": [
       "#993399",
+      "#999999",
+      "#fdadc7",
+      "#ea4c88",
+      "#424153"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "yx8k5l",
+    "url": "https://w.wallhaven.cc/full/yx/wallhaven-yx8k5l.jpg",
+    "resolution": "3840x2160",
+    "ratio": "1.78",
+    "views": 3653,
+    "favorites": 6,
+    "colors": [
+      "#000000",
+      "#663300",
+      "#424153",
+      "#996633",
+      "#666600"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "dplykg",
+    "url": "https://w.wallhaven.cc/full/dp/wallhaven-dplykg.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 11082,
+    "favorites": 63,
+    "colors": [
+      "#999999",
+      "#66cccc",
+      "#cccccc",
+      "#abbcda",
+      "#ffffff"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "wep8kq",
+    "url": "https://w.wallhaven.cc/full/we/wallhaven-wep8kq.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 3743,
+    "favorites": 58,
+    "colors": [
+      "#424153",
+      "#999999",
+      "#000000",
+      "#cccc33",
+      "#999900"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "28rj26",
+    "url": "https://w.wallhaven.cc/full/28/wallhaven-28rj26.jpg",
+    "resolution": "3840x2160",
+    "ratio": "1.78",
+    "views": 1983,
+    "favorites": 22,
+    "colors": [
+      "#ffffff",
+      "#66cccc",
+      "#abbcda",
+      "#999999",
+      "#cccccc"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "k9zqx7",
+    "url": "https://w.wallhaven.cc/full/k9/wallhaven-k9zqx7.png",
+    "resolution": "2560x1600",
+    "ratio": "1.6",
+    "views": 3629,
+    "favorites": 33,
+    "colors": [
+      "#000000",
+      "#ffffff",
+      "#999999",
+      "#663399",
+      "#424153"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "vq5lq3",
+    "url": "https://w.wallhaven.cc/full/vq/wallhaven-vq5lq3.jpg",
+    "resolution": "4000x2247",
+    "ratio": "1.78",
+    "views": 2675,
+    "favorites": 38,
+    "colors": [
+      "#e7d8b1",
+      "#996633",
+      "#424153",
+      "#000000",
+      "#cccc33"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "vpdo98",
+    "url": "https://w.wallhaven.cc/full/vp/wallhaven-vpdo98.png",
+    "resolution": "2560x1440",
+    "ratio": "1.78",
+    "views": 5446,
+    "favorites": 83,
+    "colors": [
+      "#424153",
+      "#ffffff",
+      "#cccccc",
+      "#999999",
+      "#abbcda"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "49oq6x",
+    "url": "https://w.wallhaven.cc/full/49/wallhaven-49oq6x.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 4188,
+    "favorites": 8,
+    "colors": [
+      "#660000",
+      "#000000",
+      "#cc6633",
+      "#663300",
+      "#cc3333"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "p2jw2j",
+    "url": "https://w.wallhaven.cc/full/p2/wallhaven-p2jw2j.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 2150,
+    "favorites": 6,
+    "colors": [
+      "#000000",
+      "#424153",
+      "#333399",
+      "#996633",
+      "#663300"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "47we8y",
+    "url": "https://w.wallhaven.cc/full/47/wallhaven-47we8y.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 10080,
+    "favorites": 42,
+    "colors": [
+      "#cccccc",
+      "#ffffff",
+      "#424153",
+      "#996633",
+      "#999999"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "452mg3",
+    "url": "https://w.wallhaven.cc/full/45/wallhaven-452mg3.jpg",
+    "resolution": "1920x1200",
+    "ratio": "1.6",
+    "views": 6285,
+    "favorites": 55,
+    "colors": [
+      "#ffffff",
+      "#abbcda",
+      "#cccccc",
+      "#000000",
+      "#424153"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "d5erko",
+    "url": "https://w.wallhaven.cc/full/d5/wallhaven-d5erko.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 5243,
+    "favorites": 9,
+    "colors": [
+      "#ffffff",
+      "#999999",
+      "#424153",
+      "#cccccc",
+      "#e7d8b1"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "n6dg1w",
+    "url": "https://w.wallhaven.cc/full/n6/wallhaven-n6dg1w.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 6725,
+    "favorites": 16,
+    "colors": [
+      "#663300",
+      "#996633",
+      "#cc6633",
+      "#e7d8b1",
+      "#cc3333"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "5gmpz1",
+    "url": "https://w.wallhaven.cc/full/5g/wallhaven-5gmpz1.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 2898,
+    "favorites": 40,
+    "colors": [
+      "#ffffff",
+      "#999999",
+      "#424153",
+      "#cccccc",
+      "#abbcda"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "d5gevl",
+    "url": "https://w.wallhaven.cc/full/d5/wallhaven-d5gevl.jpg",
+    "resolution": "2048x1152",
+    "ratio": "1.78",
+    "views": 2238,
+    "favorites": 9,
+    "colors": [
+      "#ffffff",
+      "#424153",
+      "#999999",
+      "#663399",
+      "#cccccc"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "d596wj",
+    "url": "https://w.wallhaven.cc/full/d5/wallhaven-d596wj.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 13308,
+    "favorites": 95,
+    "colors": [
+      "#999999",
+      "#cccc33",
+      "#424153",
+      "#cccccc",
+      "#e7d8b1"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "wqylp6",
+    "url": "https://w.wallhaven.cc/full/wq/wallhaven-wqylp6.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 9994,
+    "favorites": 110,
+    "colors": [
+      "#424153",
+      "#000000",
+      "#660000",
+      "#993399",
+      "#663399"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "pk36r9",
+    "url": "https://w.wallhaven.cc/full/pk/wallhaven-pk36r9.jpg",
+    "resolution": "2560x1600",
+    "ratio": "1.6",
+    "views": 5141,
+    "favorites": 49,
+    "colors": [
+      "#cccccc",
+      "#424153",
+      "#fdadc7",
+      "#999999",
+      "#000000"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "39opdd",
+    "url": "https://w.wallhaven.cc/full/39/wallhaven-39opdd.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 1822,
+    "favorites": 8,
+    "colors": [
+      "#424153",
+      "#999999",
+      "#abbcda",
+      "#996633",
+      "#663300"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "x6r5ro",
+    "url": "https://w.wallhaven.cc/full/x6/wallhaven-x6r5ro.png",
+    "resolution": "1921x1080",
+    "ratio": "1.78",
+    "views": 5056,
+    "favorites": 95,
+    "colors": [
+      "#424153",
+      "#000000",
+      "#333399",
+      "#999999",
+      "#66cccc"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "7229xe",
+    "url": "https://w.wallhaven.cc/full/72/wallhaven-7229xe.jpg",
+    "resolution": "1920x1200",
+    "ratio": "1.6",
+    "views": 2394,
+    "favorites": 20,
+    "colors": [
+      "#cccccc",
+      "#abbcda",
+      "#ffffff",
+      "#999999",
+      "#424153"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "r28r3q",
+    "url": "https://w.wallhaven.cc/full/r2/wallhaven-r28r3q.png",
+    "resolution": "3840x2160",
+    "ratio": "1.78",
+    "views": 1803,
+    "favorites": 8,
+    "colors": [
+      "#000000",
+      "#663300",
+      "#cc6633",
+      "#996633",
+      "#ffcc33"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "lmzvmp",
+    "url": "https://w.wallhaven.cc/full/lm/wallhaven-lmzvmp.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 2342,
+    "favorites": 12,
+    "colors": [
+      "#ffffff",
+      "#ea4c88",
+      "#cccccc",
+      "#e7d8b1",
+      "#999999"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "4gr7kd",
+    "url": "https://w.wallhaven.cc/full/4g/wallhaven-4gr7kd.jpg",
+    "resolution": "1920x1200",
+    "ratio": "1.6",
+    "views": 7897,
+    "favorites": 32,
+    "colors": [
+      "#424153",
+      "#000000",
+      "#cccccc",
+      "#999999",
+      "#996633"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "4dg7do",
+    "url": "https://w.wallhaven.cc/full/4d/wallhaven-4dg7do.jpg",
+    "resolution": "2880x1800",
+    "ratio": "1.6",
+    "views": 9446,
+    "favorites": 24,
+    "colors": [
+      "#000000",
+      "#cccccc",
+      "#66cccc",
+      "#abbcda",
+      "#ffffff"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "479rlo",
+    "url": "https://w.wallhaven.cc/full/47/wallhaven-479rlo.png",
+    "resolution": "1920x1200",
+    "ratio": "1.6",
+    "views": 4416,
+    "favorites": 32,
+    "colors": [
+      "#424153",
+      "#000000",
+      "#e7d8b1",
+      "#999999",
+      "#ffffff"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "q61157",
+    "url": "https://w.wallhaven.cc/full/q6/wallhaven-q61157.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 9552,
+    "favorites": 72,
+    "colors": [
+      "#000000",
+      "#424153",
+      "#663399",
+      "#999999",
+      "#996633"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "1plzq1",
+    "url": "https://w.wallhaven.cc/full/1p/wallhaven-1plzq1.jpg",
+    "resolution": "3508x1970",
+    "ratio": "1.78",
+    "views": 3772,
+    "favorites": 33,
+    "colors": [
+      "#999999",
+      "#e7d8b1",
+      "#996633",
+      "#424153",
+      "#000000"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "rqwx2j",
+    "url": "https://w.wallhaven.cc/full/rq/wallhaven-rqwx2j.jpg",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 1035,
+    "favorites": 29,
+    "colors": [
+      "#000000",
+      "#424153",
+      "#999999",
+      "#cccccc",
+      "#996633"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "e7jmpk",
+    "url": "https://w.wallhaven.cc/full/e7/wallhaven-e7jmpk.png",
+    "resolution": "2048x1152",
+    "ratio": "1.78",
+    "views": 2404,
+    "favorites": 29,
+    "colors": [
+      "#999999",
+      "#ffffff",
+      "#abbcda",
+      "#cccccc",
+      "#e7d8b1"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "nmjrlk",
+    "url": "https://w.wallhaven.cc/full/nm/wallhaven-nmjrlk.jpg",
+    "resolution": "1920x1200",
+    "ratio": "1.6",
+    "views": 3488,
+    "favorites": 7,
+    "colors": [
+      "#e7d8b1",
+      "#000000",
+      "#424153",
+      "#996633",
+      "#663300"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "6q2lw7",
+    "url": "https://w.wallhaven.cc/full/6q/wallhaven-6q2lw7.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 2473,
+    "favorites": 7,
+    "colors": [
+      "#663300",
+      "#000000",
+      "#996633",
+      "#cc3333",
+      "#e7d8b1"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "nml1j8",
+    "url": "https://w.wallhaven.cc/full/nm/wallhaven-nml1j8.jpg",
+    "resolution": "2560x1600",
+    "ratio": "1.6",
+    "views": 2618,
+    "favorites": 3,
+    "colors": [
       "#0099cc",
+      "#424153",
+      "#66cccc",
+      "#333399",
+      "#0066cc"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "8x11lk",
+    "url": "https://w.wallhaven.cc/full/8x/wallhaven-8x11lk.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 6367,
+    "favorites": 18,
+    "colors": [
+      "#ffcc33",
+      "#e7d8b1",
+      "#333399",
       "#ffffff",
       "#0066cc"
     ],
@@ -1547,12 +1632,29 @@
     "source": "random_fill"
   },
   {
-    "id": "w87k9r",
-    "url": "https://w.wallhaven.cc/full/w8/wallhaven-w87k9r.jpg",
+    "id": "3klrky",
+    "url": "https://w.wallhaven.cc/full/3k/wallhaven-3klrky.jpg",
     "resolution": "1920x1200",
     "ratio": "1.6",
-    "views": 9645,
-    "favorites": 62,
+    "views": 2951,
+    "favorites": 1,
+    "colors": [
+      "#ffffff",
+      "#999999",
+      "#cccccc",
+      "#e7d8b1",
+      "#abbcda"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "p9qmqj",
+    "url": "https://w.wallhaven.cc/full/p9/wallhaven-p9qmqj.png",
+    "resolution": "3840x2160",
+    "ratio": "1.78",
+    "views": 2378,
+    "favorites": 28,
     "colors": [
       "#000000",
       "#424153",
@@ -1564,137 +1666,35 @@
     "source": "random_fill"
   },
   {
-    "id": "nz5mmw",
-    "url": "https://w.wallhaven.cc/full/nz/wallhaven-nz5mmw.jpg",
+    "id": "6le216",
+    "url": "https://w.wallhaven.cc/full/6l/wallhaven-6le216.jpg",
     "resolution": "1920x1080",
     "ratio": "1.78",
-    "views": 6794,
-    "favorites": 22,
+    "views": 593,
+    "favorites": 2,
+    "colors": [
+      "#000000",
+      "#424153",
+      "#999999",
+      "#663399",
+      "#660000"
+    ],
+    "tags": [],
+    "source": "random_fill"
+  },
+  {
+    "id": "8xrzm1",
+    "url": "https://w.wallhaven.cc/full/8x/wallhaven-8xrzm1.png",
+    "resolution": "1920x1080",
+    "ratio": "1.78",
+    "views": 2471,
+    "favorites": 20,
     "colors": [
       "#333399",
-      "#424153",
-      "#0066cc",
-      "#ffffff",
-      "#66cccc"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "73v16o",
-    "url": "https://w.wallhaven.cc/full/73/wallhaven-73v16o.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 2232,
-    "favorites": 13,
-    "colors": [
-      "#424153",
-      "#ffffff",
-      "#999999",
-      "#cccccc",
-      "#663399"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "gp5gwl",
-    "url": "https://w.wallhaven.cc/full/gp/wallhaven-gp5gwl.png",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 2592,
-    "favorites": 25,
-    "colors": [
-      "#ffffff",
-      "#424153",
-      "#999999",
-      "#cccccc",
-      "#000000"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "45mrx9",
-    "url": "https://w.wallhaven.cc/full/45/wallhaven-45mrx9.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 3120,
-    "favorites": 16,
-    "colors": [
-      "#66cccc",
       "#abbcda",
-      "#996633",
-      "#ffffff",
-      "#999999"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "01qxl9",
-    "url": "https://w.wallhaven.cc/full/01/wallhaven-01qxl9.jpg",
-    "resolution": "1920x1200",
-    "ratio": "1.6",
-    "views": 5233,
-    "favorites": 23,
-    "colors": [
-      "#000000",
-      "#424153",
-      "#660000",
-      "#ffffff",
-      "#cc3333"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "nk2921",
-    "url": "https://w.wallhaven.cc/full/nk/wallhaven-nk2921.jpg",
-    "resolution": "1920x1200",
-    "ratio": "1.6",
-    "views": 3508,
-    "favorites": 4,
-    "colors": [
-      "#ffffff",
-      "#000000",
-      "#996633",
-      "#663300",
-      "#424153"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "zxopko",
-    "url": "https://w.wallhaven.cc/full/zx/wallhaven-zxopko.jpg",
-    "resolution": "1920x1200",
-    "ratio": "1.6",
-    "views": 4088,
-    "favorites": 19,
-    "colors": [
-      "#ffffff",
-      "#000000",
       "#999999",
       "#424153",
-      "#cccccc"
-    ],
-    "tags": [],
-    "source": "random_fill"
-  },
-  {
-    "id": "nr2zrq",
-    "url": "https://w.wallhaven.cc/full/nr/wallhaven-nr2zrq.jpg",
-    "resolution": "1920x1080",
-    "ratio": "1.78",
-    "views": 4695,
-    "favorites": 24,
-    "colors": [
-      "#ffffff",
-      "#cccccc",
-      "#fdadc7",
-      "#cc6633",
-      "#ffcc33"
+      "#ffffff"
     ],
     "tags": [],
     "source": "random_fill"
